@@ -1,0 +1,2 @@
+****Welcome to the Medical Cost Prediction Project****
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcharanhu.medium.com%2Fmedical-insurance-cost-prediction-machine-learning-case-study-2c11ad734bf4&psig=AOvVaw0ZBFEvREENui09HqGEKDHr&ust=1709219881063000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCOiBx7CqzoQDFQAAAAAdAAAAABAE)
